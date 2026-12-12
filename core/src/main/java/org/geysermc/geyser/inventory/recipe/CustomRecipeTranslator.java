@@ -88,7 +88,7 @@ public final class CustomRecipeTranslator {
             return ItemDescriptorWithCount.EMPTY;
         }
         return new ItemDescriptorWithCount(new DefaultDescriptor(mapping.getBedrockDefinition(),
-                mapping.getBedrockData()), ingredient.count());
+                mapping.getBedrockData(), mapping.getBedrockIdentifier()), ingredient.count());
     }
 
     private static ItemData output(GeyserSession session, CustomRecipe.Result result) {
